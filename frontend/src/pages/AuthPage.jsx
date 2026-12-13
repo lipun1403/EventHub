@@ -81,10 +81,6 @@ export default function AuthPage() {
     }
   }
 
-  function fillDemo(email, password) {
-    setForm((prev) => ({ ...prev, email, password }));
-  }
-
   return (
     <div className="flex min-h-[calc(100vh-4rem)] items-center justify-center px-4 py-10">
       <div className="w-full max-w-md rounded-2xl border border-slate-800 bg-slate-900/90 p-7 shadow-2xl">
@@ -303,30 +299,6 @@ export default function AuthPage() {
             </span>
           </button>
         </form>
-
-        {mode === "login" && (
-          <div className="mt-6 rounded-xl border border-slate-800 bg-slate-950/70 p-3 text-xs text-slate-400">
-            <p className="mb-2 font-semibold text-slate-300">
-              Seeded Demo Login (requires <code className="text-slate-200">npm run seed</code>):
-            </p>
-            <div className="flex flex-wrap gap-2">
-              <button
-                type="button"
-                onClick={() => fillDemo("user@eventhub.dev", "User@123")}
-                className="rounded-lg border border-slate-700 bg-slate-900 px-2.5 py-1 text-slate-200 hover:border-indigo-500"
-              >
-                Fill Demo User
-              </button>
-              <button
-                type="button"
-                onClick={() => fillDemo("admin@eventhub.dev", "Admin@123")}
-                className="rounded-lg border border-amber-500/40 bg-slate-900 px-2.5 py-1 text-amber-300 hover:border-amber-400"
-              >
-                Fill Demo Admin
-              </button>
-            </div>
-          </div>
-        )}
       </div>
     </div>
   );
