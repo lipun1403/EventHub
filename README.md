@@ -1,6 +1,6 @@
 # EventHub — Event Ticket Booking System
 
-A full-stack Event Ticket Booking System built with **Express.js**, **MongoDB (Mongoose)**, **React**, and **Tailwind CSS**, structured in the architectural style of [VidServe](https://github.com/lipun1403/VidServe) (`asyncHandler`, `ApiError`, `ApiResponse`, Mongoose models with bcrypt/JWT methods, modular controllers, routes, and middlewares).
+A full-stack Event Ticket Booking System built with **Express.js**, **MongoDB (Mongoose)**, **React**, and **Tailwind CSS**, with a modular backend structure (`asyncHandler`, `ApiError`, `ApiResponse` utilities, Mongoose models with bcrypt/JWT methods, and separate controllers, routes, and middlewares).
 
 ## Features
 
@@ -23,6 +23,30 @@ A full-stack Event Ticket Booking System built with **Express.js**, **MongoDB (M
 - Ticket booking modal with live total calculation; **Book** button automatically disables for sold-out or already-started events.
 - **My Bookings** page displaying booking status, timestamps, total price, and **Cancel** action for eligible reservations.
 - **Admin** dashboard to create, edit, delete events, and add seat capacity.
+
+## Screenshots
+
+### Authentication
+| Login | Register |
+|---|---|
+| ![Login](screenshots/login.png) | ![Register](screenshots/register.png) |
+
+### Events Dashboard
+Browse upcoming events with search and filters (event code, name, venue, category, price range, date range). Admins also see inline **+10 Seats**, **Edit**, and **Delete** actions.
+
+![Events Dashboard](screenshots/events-dashboard.png)
+
+### Admin Event Management
+Create events, edit or delete them, and add seat capacity.
+
+![Admin Event Management](screenshots/admin-manage-events.png)
+
+### Profile & Booking Activity
+Booking summary, per-event inventory, tickets sold, and revenue.
+
+![Profile Overview](screenshots/profile-overview.png)
+
+![Event Stats and Bookings](screenshots/profile-event-stats-bookings.png)
 
 ## Project Structure
 
